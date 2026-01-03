@@ -1,0 +1,57 @@
+{
+  "pizzas": [
+    {
+      "title": "Mario Special",
+      "description": "An extra cheesy pizza on a thin and crispy base, loaded with olives and mushrooms.",
+      "toppings": [
+        "mushrooms",
+        "olives"
+      ],
+      "price": 12,
+      "id": "1"
+    },
+    {
+      "title": "Luigi Special",
+      "description": "Peppers and mushrooms on a Luigi-special garlic base, with bbq sauce instead of the usual tomato.",
+      "toppings": [
+        "mushrooms",
+        "peppers"
+      ],
+      "price": 10,
+      "id": "2"
+    },
+    {
+      "title": "Peach's Hawaiian",
+      "description": "A fruity combination of pineapply, sweetorn and mushrooms on a light, thin base.",
+      "toppings": [
+        "pineapple"
+      ],
+      "price": 15,
+      "id": "3"
+    },
+    {
+      "id": "74b0",
+      "title": "New York Supreme",
+      "description": "I am not sure what to say",
+      "toppings": [
+        "mushrooms",
+        "peppers",
+        "olives"
+      ],
+      "price": 99
+    },
+    {
+      "id": "ff36",
+      "title": "FCJ Pizza",
+      "description": "oldest pizza operations, and it has retained much of its original New York character. ",
+      "toppings": [
+        "mushrooms",
+        "peppers",
+        "sweetcorn",
+        "olives",
+        "pineapple"
+      ],
+      "price": 88
+    }
+  ]
+}
